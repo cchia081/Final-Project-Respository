@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   sodipodi:docname="part2.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.54185698"
+     inkscape:cx="431.84827"
+     inkscape:cy="616.39881"
+     inkscape:window-width="1470"
+     inkscape:window-height="895"
+     inkscape:window-x="0"
+     inkscape:window-y="61"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       style="fill:none;stroke:#d61d1d;stroke-width:0.93"
+       d="m 98.146284,59.571376 c 28.113256,-1.062866 38.517666,14.318194 48.828996,29.785688 18.35657,16.334676 27.28232,41.111596 16.11357,54.688476 -13.28172,17.7947 -7.81968,34.25056 -3.41803,50.78216 5.96628,22.41237 -10.83637,24.90193 -24.90279,29.78569 l -30.27398,9.27751 c -11.328256,1.28262 -20.132933,4.33175 -18.555014,14.64869 -13.112287,15.01177 -27.093752,11.77079 -41.50465,-0.48828 C 31.988026,228.39904 18.674845,198.68794 31.250559,186.52677 58.400115,174.37808 55.231676,163.7453 57.618217,152.83476 L 42.969518,94.239965 C 44.312652,77.218044 53.373446,69.62882 66.407437,66.895725 Z"
+       id="path1"
+       sodipodi:nodetypes="ccccccccccccc" />
+    <path
+       style="fill:none;stroke:#d61d1d;stroke-width:0.93"
+       d="M 54.200186,81.056135 Z"
+       id="path2" />
+  </g>
+</svg>

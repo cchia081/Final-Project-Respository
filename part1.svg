@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   sodipodi:docname="part1.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.58211169"
+     inkscape:cx="331.55149"
+     inkscape:cy="572.05517"
+     inkscape:window-width="1470"
+     inkscape:window-height="895"
+     inkscape:window-x="0"
+     inkscape:window-y="61"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       style="fill:none;stroke:#d61d1d;stroke-width:0.93"
+       d="m 41.361621,56.815412 c 9.421053,-22.352254 26.308893,-25.504197 44.088762,-26.36235 26.949767,17.954982 48.083407,12.645447 70.451107,12.272129 28.13123,12.091992 21.20465,39.765233 29.99854,60.451599 6.48031,20.49382 2.59014,33.58015 -16.36284,35.90734 -15.86371,9.24569 -12.57928,20.08706 -14.99927,30.45306 3.126,18.48709 9.67494,18.148 14.99927,24.54426 12.90722,12.34425 10.40896,26.61419 4.09071,41.36162 -4.80855,37.28482 -19.4195,33.72628 -30.90758,43.17971 C 113.48111,295.43122 90.118743,282.8554 65.451357,276.8047 46.511208,268.62454 30.636664,258.14517 21.362595,242.71545 8.2192587,221.6238 19.111454,209.77659 19.999026,194.08145 41.713374,175.99251 36.093963,158.24748 39.543527,139.08414 32.56667,128.29828 13.350926,116.59673 17.271886,103.63131 9.2012045,71.925417 32.243783,71.332785 41.361621,56.815412 Z"
+       id="path1"
+       sodipodi:nodetypes="ccccccccccccccc" />
+  </g>
+</svg>
